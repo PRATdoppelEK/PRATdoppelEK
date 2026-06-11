@@ -62,4 +62,4 @@ ML Engineer · AI Engineer · Data Scientist · Battery Systems Engineer
 
 ---
 
-*Languages: English (C2) · German (B2) · Hindi (native)*
+*Languages: English (C2) · German (B2+) · Hindi (native)*
