@@ -47,7 +47,7 @@ alert breakdowns, and unit-level drill-down, all in a deployed, interactive inte
 ### 📋 Tender Compliance RAG — Live Demo
 RAG-based assistant for tender and grid compliance document review — semantic search and Q&A
 over regulatory documents, deployed on Streamlit Cloud.
-🔗 **[Live demo]((https://tender-compliance-rag-ej3hpahnvtu6yaf3bvtijw.streamlit.app/))**
+🔗 **[Live demo](https://tender-compliance-rag-ej3hpahnvtu6yaf3bvtijw.streamlit.app/))**
 `Python` `LangChain` `RAG` `Compliance`
 
 ### 🧑‍💻 HITL-Ops — Human-in-the-Loop ML Operations Platform
