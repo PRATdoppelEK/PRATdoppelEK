@@ -15,10 +15,9 @@ understand what the data physically means. Battery degradation models, thermal s
 time-series data from industrial systems: this is the domain knowledge my ML solutions are
 built on.
 
-I build multi-agent systems with human-in-the-loop review, production-grade computer vision
-pipelines, and deployed RAG/predictive-maintenance applications — bringing the same rigor
-from battery engineering to agentic AI architecture. Several projects below are live and
-clickable, not just described.
+I build multi-agent systems with human-in-the-loop review, computer vision pipelines, and
+RAG and predictive-maintenance applications. Two projects below are live demos. For the
+others, the code is private: I am happy to walk you through it in an interview.
 
 ---
 
@@ -39,27 +38,27 @@ clickable, not just described.
 ## Featured projects
 
 ### ⚡ Inverter Predictive AI — Live Demo
-Predictive maintenance dashboard for solar inverter fleets — fleet-level anomaly detection,
-alert breakdowns, and unit-level drill-down, all in a deployed, interactive interface.
+Shows which solar inverters need service, which part is failing, and when the next ones will
+follow. Synthetic fleet with a year of history; the forecast is checked against a baseline.
 🔗 **[Live demo](https://inverter-predictive-ai-hcopvamifmfhgdxawjq4n8.streamlit.app/)**
 `Python` `Streamlit` `Time-series` `Predictive Maintenance`
 
 ### 📋 Tender Compliance RAG — Live Demo
 RAG-based assistant for tender and grid compliance document review — semantic search and Q&A
 over regulatory documents, deployed on Streamlit Cloud.
-🔗 **[Live demo](https://tender-compliance-rag-ej3hpahnvtu6yaf3bvtijw.streamlit.app/))**
-`Python` `LangChain` `RAG` `Compliance`
+🔗 **[Live demo](https://tender-compliance-rag-ej3hpahnvtu6yaf3bvtijw.streamlit.app/)**
+`Python` `sentence-transformers` `RAG` `Compliance`
 
 ### 🧑‍💻 HITL-Ops — Human-in-the-Loop ML Operations Platform
 End-to-end platform merging extraction, anomaly detection, classification, and decision
 agents with a confidence-based human review workflow. Processes records through automated
-quality gates, escalating low-confidence cases for review and feeding corrections back into
-an RLHF dataset. Full audit trail and live dashboards.
+quality gates, escalating low-confidence cases for review and saving corrections as a
+training dataset. Full audit trail and live dashboards.
 `Python` `Streamlit` `n8n` `PyTorch` `FAISS` `Ollama` `scikit-learn` `HITL`
 
 ### 🔍 Vision-Agent-QC — Multi-Agent Battery Cell Visual QC
-Battery cell defect detection system built on a custom CNN (98.8% test accuracy, 0.988 macro
-F1) orchestrated by four cooperating agents — vision, memory, decision, and feedback —
+Battery cell defect detection system built on a custom CNN (98.8% accuracy on synthetic test
+images) orchestrated by four cooperating agents — vision, memory, decision, and feedback —
 communicating over a typed Agent-to-Agent (A2A) protocol. Includes cross-session memory and
 live drift detection.
 `Python` `PyTorch` `OpenCV` `A2A Protocol` `Multi-Agent` `Computer Vision`
@@ -77,20 +76,20 @@ non-technical business teams.
 
 ### 🔋 Battery Digital Twin
 LSTM/GRU/Transformer ensemble for SOH/SOC/RUL prediction with FastAPI serving, Streamlit
-dashboard, Evidently AI drift monitoring, and Kubernetes HPA auto-scaling (1→5 pods); CI/CD
-via GitHub Actions to Azure and AWS.
+dashboard, Evidently AI drift monitoring, and Kubernetes auto-scaling, run locally on
+minikube. GitHub Actions runs smoke tests and builds the Docker images.
 `Python` `PyTorch` `FastAPI` `Kubernetes` `Docker` `Evidently AI` `CI/CD`
 
 ### 📄 RAG Pipeline for Engineering Documentation
-Production-ready Retrieval-Augmented Generation pipeline over internal simulation guidelines.
+Retrieval-Augmented Generation pipeline over internal simulation guidelines.
 Integrates local LLMs for data privacy. Semantic search over complex engineering
 specifications.
 `LangChain` `LlamaIndex` `FAISS` `RAG` `local-LLM`
 
 ### 🔋 Battery SOH Prediction — LSTM/RNN
-LSTM and RNN models for State-of-Health estimation and degradation forecasting on real
-industrial battery datasets. Benchmarked against Random Forest and SVM baselines
-(~18% lower MAE, MAE=0.018, R²=0.94).
+Forecasts battery State-of-Health 10 cycles ahead on a synthetic, NASA-like dataset. Compares
+LSTM, RNN and GRU with SVM, Random Forest and a no-change baseline. The Random Forest won
+(R² 0.976); the GRU was the best neural network (R² 0.963).
 `Python` `PyTorch` `LSTM` `time-series` `battery`
 
 ---
